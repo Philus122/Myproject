@@ -15,4 +15,4 @@ Philus122
 
 
 ## Adidas Sales Performance Dashboard
-! [Adidas Dashboard](<Adidas Sales Performance Dashboard.PNG>)
+![Adidas Dashboard](<Adidas Sales Performance Dashboard.PNG>)
