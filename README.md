@@ -12,3 +12,7 @@ This project analyzes Coca-Cola sales data to uncover trends, performance, and i
 
 ## Author
 Philus122
+
+
+## Adidas Sales Performance Dashboard
+! [Adidas Dashboard](<Adidas Sales Performance Dashboard.PNG>)
